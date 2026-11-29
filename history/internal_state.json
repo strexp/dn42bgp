@@ -1,5 +1,5 @@
 {
-  "last_commit": "7b2d7b3fc7e5a7ccf633b2c23ffa5671eabd5af3",
+  "last_commit": "7d5d383f8bd4801d91e95d235527c3f1dc77333c",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98416,6 +98416,27 @@
           "mnt-by": "PEANUTBUTTER-MNT"
         },
         "start": "2026-11-28T02:52:26"
+      },
+      "AS4242423015": {
+        "val": {
+          "as-name": "AS-FROZENMIND-DN42",
+          "mnt-by": "FROZENMIND-MNT"
+        },
+        "start": "2026-11-29T00:00:00"
+      },
+      "AS4242420616": {
+        "val": {
+          "as-name": "HOSHIZUKIMIO-AS",
+          "mnt-by": "HOSHIZUKIMIO-MNT"
+        },
+        "start": "2026-11-29T19:22:44"
+      },
+      "AS4242420172": {
+        "val": {
+          "as-name": "AS-DGT-DN42",
+          "mnt-by": "JSELLA-MNT"
+        },
+        "start": "2026-11-29T21:02:52"
       }
     },
     "dns": {
@@ -123662,6 +123683,24 @@
           "mntner": "PEANUTBUTTER-MNT"
         },
         "start": "2026-11-28T02:52:26"
+      },
+      "FROZENMIND-MNT": {
+        "val": {
+          "mntner": "FROZENMIND-MNT"
+        },
+        "start": "2026-11-29T00:00:00"
+      },
+      "HOSHIZUKIMIO-MNT": {
+        "val": {
+          "mntner": "HOSHIZUKIMIO-MNT"
+        },
+        "start": "2026-11-29T19:22:44"
+      },
+      "JSELLA-MNT": {
+        "val": {
+          "mntner": "JSELLA-MNT"
+        },
+        "start": "2026-11-29T21:02:52"
       }
     },
     "registry": {
@@ -125504,6 +125543,13 @@
           "mnt-by": "JHL-MNT"
         },
         "start": "2026-10-22T06:44:35"
+      },
+      "ORG-DGT-DN42": {
+        "val": {
+          "org-name": "Digital Genesis",
+          "mnt-by": "JSELLA-MNT"
+        },
+        "start": "2026-11-29T21:02:52"
       }
     }
   }
