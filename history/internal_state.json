@@ -1,5 +1,5 @@
 {
-  "last_commit": "142d9bd2f6ff75cdc63dadeb230f9429830eddc1",
+  "last_commit": "468a0f1c0790c51e8121853232a364418755ebc2",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -108070,6 +108070,12 @@
           "mnt-by": "TAL-MNT"
         },
         "start": "2026-11-25T19:11:58"
+      },
+      "as39792.dn42": {
+        "val": {
+          "mnt-by": "NICO-MNT"
+        },
+        "start": "2026-11-30T19:11:49"
       }
     },
     "mntner": {
