@@ -1,5 +1,5 @@
 {
-  "last_commit": "7d5d383f8bd4801d91e95d235527c3f1dc77333c",
+  "last_commit": "142d9bd2f6ff75cdc63dadeb230f9429830eddc1",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98437,6 +98437,13 @@
           "mnt-by": "JSELLA-MNT"
         },
         "start": "2026-11-29T21:02:52"
+      },
+      "AS4242421795": {
+        "val": {
+          "as-name": "AS-TOKE-DN42",
+          "mnt-by": "TOKE-MNT"
+        },
+        "start": "2026-11-29T22:21:11"
       }
     },
     "dns": {
@@ -123701,6 +123708,12 @@
           "mntner": "JSELLA-MNT"
         },
         "start": "2026-11-29T21:02:52"
+      },
+      "TOKE-MNT": {
+        "val": {
+          "mntner": "TOKE-MNT"
+        },
+        "start": "2026-11-29T22:21:11"
       }
     },
     "registry": {
