@@ -1,5 +1,5 @@
 {
-  "last_commit": "468a0f1c0790c51e8121853232a364418755ebc2",
+  "last_commit": "d637953c4f153337fb6a5cc7fe566ca0aef2fb6c",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -34190,6 +34190,16 @@
           },
           "start": "2024-01-27T13:10:18",
           "end": "2026-11-27T20:15:06"
+        }
+      ],
+      "AS10977": [
+        {
+          "value": {
+            "as-name": "JIANYUELAB-AS",
+            "mnt-by": "JHL-MNT"
+          },
+          "start": "2026-10-22T06:44:35",
+          "end": "2026-11-30T23:47:02"
         }
       ]
     },
@@ -71995,6 +72005,15 @@
           "start": "2021-10-06T10:19:18",
           "end": "2026-11-23T13:18:38"
         }
+      ],
+      "JHL-MNT": [
+        {
+          "value": {
+            "mntner": "JHL-MNT"
+          },
+          "start": "2026-10-22T06:44:35",
+          "end": "2026-11-30T23:47:02"
+        }
       ]
     },
     "registry": {
@@ -77978,6 +77997,16 @@
           },
           "start": "2024-04-30T20:43:57",
           "end": "2026-09-07T20:26:28"
+        }
+      ],
+      "ORG-JIANYUELAB": [
+        {
+          "value": {
+            "org-name": "JianyueLab Ltd",
+            "mnt-by": "JHL-MNT"
+          },
+          "start": "2026-10-22T06:44:35",
+          "end": "2026-11-30T23:47:02"
         }
       ]
     }
@@ -97811,9 +97840,9 @@
       "AS10977": {
         "val": {
           "as-name": "JIANYUELAB-AS",
-          "mnt-by": "JHL-MNT"
+          "mnt-by": "JYL-MNT"
         },
-        "start": "2026-10-22T06:44:35"
+        "start": "2026-11-30T23:47:02"
       },
       "AS4242421711": {
         "val": {
@@ -98444,6 +98473,20 @@
           "mnt-by": "TOKE-MNT"
         },
         "start": "2026-11-29T22:21:11"
+      },
+      "AS4242423289": {
+        "val": {
+          "as-name": "AS-MAGPIE-DN42",
+          "mnt-by": "MAGPIE-MNT"
+        },
+        "start": "2026-11-30T21:54:11"
+      },
+      "AS4242422252": {
+        "val": {
+          "as-name": "LSYOL-AS",
+          "mnt-by": "LSYOL-MNT"
+        },
+        "start": "2026-12-01T09:55:07"
       }
     },
     "dns": {
@@ -108076,6 +108119,12 @@
           "mnt-by": "NICO-MNT"
         },
         "start": "2026-11-30T19:11:49"
+      },
+      "jyl.dn42": {
+        "val": {
+          "mnt-by": "JYL-MNT"
+        },
+        "start": "2026-11-30T23:47:02"
       }
     },
     "mntner": {
@@ -123175,12 +123224,6 @@
         },
         "start": "2026-10-22T02:09:12"
       },
-      "JHL-MNT": {
-        "val": {
-          "mntner": "JHL-MNT"
-        },
-        "start": "2026-10-22T06:44:35"
-      },
       "THENETWORKERY-MNT": {
         "val": {
           "mntner": "THENETWORKERY-MNT"
@@ -123720,6 +123763,24 @@
           "mntner": "TOKE-MNT"
         },
         "start": "2026-11-29T22:21:11"
+      },
+      "MAGPIE-MNT": {
+        "val": {
+          "mntner": "MAGPIE-MNT"
+        },
+        "start": "2026-11-30T21:54:11"
+      },
+      "JYL-MNT": {
+        "val": {
+          "mntner": "JYL-MNT"
+        },
+        "start": "2026-11-30T23:47:02"
+      },
+      "LSYOL-MNT": {
+        "val": {
+          "mntner": "LSYOL-MNT"
+        },
+        "start": "2026-12-01T09:55:07"
       }
     },
     "registry": {
@@ -125558,10 +125619,10 @@
       },
       "ORG-JIANYUELAB": {
         "val": {
-          "org-name": "JianyueLab Ltd",
-          "mnt-by": "JHL-MNT"
+          "org-name": "JianyueLab",
+          "mnt-by": "JYL-MNT, LAUNCHPAD-MNT"
         },
-        "start": "2026-10-22T06:44:35"
+        "start": "2026-11-30T23:47:02"
       },
       "ORG-DGT-DN42": {
         "val": {
