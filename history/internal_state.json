@@ -1,5 +1,5 @@
 {
-  "last_commit": "d637953c4f153337fb6a5cc7fe566ca0aef2fb6c",
+  "last_commit": "97f893112cc7d8be6b226d1e279cbbda0e02743d",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -108125,6 +108125,12 @@
           "mnt-by": "JYL-MNT"
         },
         "start": "2026-11-30T23:47:02"
+      },
+      "magpie.dn42": {
+        "val": {
+          "mnt-by": "MAGPIE-MNT"
+        },
+        "start": "2026-12-02T02:16:33"
       }
     },
     "mntner": {
