@@ -1,5 +1,5 @@
 {
-  "last_commit": "97f893112cc7d8be6b226d1e279cbbda0e02743d",
+  "last_commit": "bd69e146365c83205b5c28dd2161fccbc2b6484d",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98487,6 +98487,20 @@
           "mnt-by": "LSYOL-MNT"
         },
         "start": "2026-12-01T09:55:07"
+      },
+      "AS4242421094": {
+        "val": {
+          "as-name": "CRUJERA-NETWORKS",
+          "mnt-by": "CRUJERA-MNT"
+        },
+        "start": "2026-12-02T21:53:55"
+      },
+      "AS4242420676": {
+        "val": {
+          "as-name": "VIPER-AS",
+          "mnt-by": "VIPER-MNT"
+        },
+        "start": "2026-12-03T03:57:52"
       }
     },
     "dns": {
@@ -108131,6 +108145,12 @@
           "mnt-by": "MAGPIE-MNT"
         },
         "start": "2026-12-02T02:16:33"
+      },
+      "yuan1182.dn42": {
+        "val": {
+          "mnt-by": "LSYOL-MNT"
+        },
+        "start": "2026-12-03T13:31:15"
       }
     },
     "mntner": {
@@ -123787,6 +123807,18 @@
           "mntner": "LSYOL-MNT"
         },
         "start": "2026-12-01T09:55:07"
+      },
+      "CRUJERA-MNT": {
+        "val": {
+          "mntner": "CRUJERA-MNT"
+        },
+        "start": "2026-12-02T21:53:55"
+      },
+      "VIPER-MNT": {
+        "val": {
+          "mntner": "VIPER-MNT"
+        },
+        "start": "2026-12-03T03:57:52"
       }
     },
     "registry": {
