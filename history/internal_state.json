@@ -1,5 +1,5 @@
 {
-  "last_commit": "f0de29e2542e71845ec04f58f0a975a80e056df9",
+  "last_commit": "846673a00ad78c77a892741f6a1301641f653d74",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98602,6 +98602,27 @@
           "mnt-by": "LEMOFIZZ-MNT"
         },
         "start": "2026-12-07T10:09:59"
+      },
+      "AS4242420287": {
+        "val": {
+          "as-name": "AS-NEKO205-DN42",
+          "mnt-by": "NEKO205-MNT"
+        },
+        "start": "2026-12-07T13:11:56"
+      },
+      "AS4242422714": {
+        "val": {
+          "as-name": "YATOROO-AS",
+          "mnt-by": "YATOROO-MNT"
+        },
+        "start": "2026-12-08T03:47:22"
+      },
+      "AS4242421348": {
+        "val": {
+          "as-name": "AS-TINKER-DN42",
+          "mnt-by": "TINKER-MNT"
+        },
+        "start": "2026-12-08T07:08:03"
       }
     },
     "dns": {
@@ -108235,6 +108256,18 @@
         },
         "start": "2026-12-03T13:31:15"
       },
+      "hoshizukimio.dn42": {
+        "val": {
+          "mnt-by": "HOSHIZUKIMIO-MNT"
+        },
+        "start": "2026-12-04T13:19:01"
+      },
+      "nanami.dn42": {
+        "val": {
+          "mnt-by": "HOSHIZUKIMIO-MNT"
+        },
+        "start": "2026-12-04T13:19:01"
+      },
       "motysten.dn42": {
         "val": {
           "mnt-by": "MOTYSTEN-MNT"
@@ -108246,6 +108279,24 @@
           "mnt-by": "MOTYSTEN-MNT"
         },
         "start": "2026-12-05T17:58:22"
+      },
+      "cdn.dn42": {
+        "val": {
+          "mnt-by": "TES286-MNT"
+        },
+        "start": "2026-12-07T11:39:23"
+      },
+      "as4242420104.dn42": {
+        "val": {
+          "mnt-by": "NICO-MNT"
+        },
+        "start": "2026-12-07T21:28:58"
+      },
+      "tinker.dn42": {
+        "val": {
+          "mnt-by": "TINKER-MNT"
+        },
+        "start": "2026-12-08T07:08:03"
       }
     },
     "mntner": {
@@ -123938,6 +123989,24 @@
           "mntner": "LEMOFIZZ-MNT"
         },
         "start": "2026-12-07T10:09:59"
+      },
+      "NEKO205-MNT": {
+        "val": {
+          "mntner": "NEKO205-MNT"
+        },
+        "start": "2026-12-07T13:11:56"
+      },
+      "YATOROO-MNT": {
+        "val": {
+          "mntner": "YATOROO-MNT"
+        },
+        "start": "2026-12-08T03:47:22"
+      },
+      "TINKER-MNT": {
+        "val": {
+          "mntner": "TINKER-MNT"
+        },
+        "start": "2026-12-08T07:08:03"
       }
     },
     "registry": {
