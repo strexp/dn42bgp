@@ -1,5 +1,5 @@
 {
-  "last_commit": "0bab37373f5002de071561d3ec4edb7b66e66fdb",
+  "last_commit": "ef6ce424d57dd2804e73166e7e8d127948a0f3da",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98651,6 +98651,13 @@
           "mnt-by": "TOSTER-MNT"
         },
         "start": "2026-12-09T04:47:50"
+      },
+      "AS4242421186": {
+        "val": {
+          "as-name": "AS-JOVEYU-DN42",
+          "mnt-by": "JOVEYU-MNT"
+        },
+        "start": "2026-12-09T08:00:26"
       }
     },
     "dns": {
@@ -108325,6 +108332,12 @@
           "mnt-by": "TINKER-MNT"
         },
         "start": "2026-12-08T07:08:03"
+      },
+      "jove.dn42": {
+        "val": {
+          "mnt-by": "JOVEYU-MNT"
+        },
+        "start": "2026-12-09T08:00:26"
       }
     },
     "mntner": {
@@ -124059,6 +124072,12 @@
           "mntner": "TOSTER-MNT"
         },
         "start": "2026-12-09T04:47:50"
+      },
+      "JOVEYU-MNT": {
+        "val": {
+          "mntner": "JOVEYU-MNT"
+        },
+        "start": "2026-12-09T08:00:26"
       }
     },
     "registry": {
