@@ -1,5 +1,5 @@
 {
-  "last_commit": "451e9c0073a3e7154e7d2cbcdca1b4ce94f0b446",
+  "last_commit": "cc45809b682edf4d5bedadad1719ec4c8d6c5da4",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -5850,6 +5850,14 @@
           },
           "start": "2018-02-25T18:36:09",
           "end": "2024-10-14T17:43:58"
+        },
+        {
+          "value": {
+            "as-name": "AS-WYLIE-DN42",
+            "mnt-by": "WYLIE-MNT"
+          },
+          "start": "2025-05-03T22:11:23",
+          "end": "2026-12-12T21:46:40"
         }
       ],
       "AS4242420441": [
@@ -90882,13 +90890,6 @@
         },
         "start": "2025-05-03T21:36:59"
       },
-      "AS4242420440": {
-        "val": {
-          "as-name": "AS-WYLIE-DN42",
-          "mnt-by": "WYLIE-MNT"
-        },
-        "start": "2025-05-03T22:11:23"
-      },
       "AS4242421818": {
         "val": {
           "as-name": "JOSHUA-AS",
@@ -98665,6 +98666,34 @@
           "mnt-by": "LICHTUNG-MNT"
         },
         "start": "2026-12-10T07:22:09"
+      },
+      "AS4242421885": {
+        "val": {
+          "as-name": "AS-NEBELWERK-DN42",
+          "mnt-by": "NEBELWERK-MNT"
+        },
+        "start": "2026-12-10T15:38:36"
+      },
+      "AS4242421187": {
+        "val": {
+          "as-name": "AS-DEXTER-DN42",
+          "mnt-by": "PUKY-MNT"
+        },
+        "start": "2026-12-12T06:26:53"
+      },
+      "AS4242422188": {
+        "val": {
+          "as-name": "AS-ZZING123-DN42",
+          "mnt-by": "ZZING123-MNT"
+        },
+        "start": "2026-12-12T21:04:09"
+      },
+      "AS211411": {
+        "val": {
+          "as-name": "AS-WYLIE-DN42",
+          "mnt-by": "WYLIE-MNT"
+        },
+        "start": "2026-12-12T21:46:40"
       }
     },
     "dns": {
@@ -108357,6 +108386,12 @@
           "mnt-by": "KYANET-MNT"
         },
         "start": "2026-12-10T14:10:55"
+      },
+      "avenant.dn42": {
+        "val": {
+          "mnt-by": "AVENANT-MNT"
+        },
+        "start": "2026-12-12T11:00:51"
       }
     },
     "mntner": {
@@ -124103,6 +124138,24 @@
           "mntner": "LICHTUNG-MNT"
         },
         "start": "2026-12-10T07:22:09"
+      },
+      "NEBELWERK-MNT": {
+        "val": {
+          "mntner": "NEBELWERK-MNT"
+        },
+        "start": "2026-12-10T15:38:36"
+      },
+      "PUKY-MNT": {
+        "val": {
+          "mntner": "PUKY-MNT"
+        },
+        "start": "2026-12-12T06:26:53"
+      },
+      "ZZING123-MNT": {
+        "val": {
+          "mntner": "ZZING123-MNT"
+        },
+        "start": "2026-12-12T21:04:09"
       }
     },
     "registry": {
