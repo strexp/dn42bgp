@@ -1,5 +1,5 @@
 {
-  "last_commit": "45b12ae4c113be68e8fc3e3b12c3d48c9cee5854",
+  "last_commit": "da0065fb49c1e679eae46f878978bd031ec50a24",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98694,6 +98694,13 @@
           "mnt-by": "WYLIE-MNT"
         },
         "start": "2026-12-12T21:46:40"
+      },
+      "AS4242420405": {
+        "val": {
+          "as-name": "AS-AETHERCOM-DN42",
+          "mnt-by": "AETHERCOM-MNT"
+        },
+        "start": "2026-12-13T14:17:08"
       }
     },
     "dns": {
@@ -108404,6 +108411,12 @@
           "mnt-by": "ZZING123-MNT"
         },
         "start": "2026-12-13T11:45:50"
+      },
+      "puky.dn42": {
+        "val": {
+          "mnt-by": "PUKY-MNT"
+        },
+        "start": "2026-12-13T11:52:02"
       }
     },
     "mntner": {
@@ -124168,6 +124181,12 @@
           "mntner": "ZZING123-MNT"
         },
         "start": "2026-12-12T21:04:09"
+      },
+      "AETHERCOM-MNT": {
+        "val": {
+          "mntner": "AETHERCOM-MNT"
+        },
+        "start": "2026-12-13T14:17:08"
       }
     },
     "registry": {
