@@ -1,6 +1,6 @@
 # roa_wizard 0.1.12 - Kioubit.dn42
-# Created: 1797229965
-# Commit: da0065fb49c1e679eae46f878978bd031ec50a24
+# Created: 1797310121
+# Commit: 76dec6ec1d2e46e4a3943cfd35ba0e090b0dc60e
 
 route fd6f:e34d:80de::/48 max 64 as 4242421815;
 route fd50:d448:b3c1::/48 max 48 as 4242420093;
@@ -367,6 +367,7 @@ route fddd:5c:d666::/48 max 48 as 4242421112;
 route fd01:470:7d4c::/48 max 64 as 64600;
 route fdd7:3a81:dd34::/48 max 48 as 4242422226;
 route fd91:5b03:2949::/48 max 48 as 4242421145;
+route fd32:6588:2f58::/48 max 48 as 4242421134;
 route fd04:77db:a8bf::/48 max 48 as 4242422429;
 route fd98:fd80:b4bf::/48 max 48 as 4242420903;
 route fd31:4a44:9849::/48 max 48 as 4242420730;
@@ -384,6 +385,7 @@ route fdac:bf75:dd82::/48 max 48 as 4242423049;
 route fde2:6ea7:1c3::/48 max 48 as 4242420503;
 route fdd6:aff6:5f6f::/48 max 64 as 76198;
 route fdaa:3e63:2790::/48 max 48 as 4242420381;
+route fd91:4670:1785::/48 max 48 as 4242423599;
 route fd00:add:8086::/48 max 48 as 4242420147;
 route fd72:ee9b:57fa::/48 max 48 as 4242423282;
 route fd2f:1986:1986::/48 max 64 as 4242422805;
@@ -741,7 +743,6 @@ route fd9b:797d:6488::/48 max 48 as 4242423150;
 route fd42:2029:62da::/48 max 48 as 4242422029;
 route fdb1:4242:3538::/48 max 64 as 4242423538;
 route fd92:3823:80fd:d300::/64 max 64 as 4242423706;
-route fd10:127:1277::/48 max 64 as 4242421277;
 route fdaa:f668:8ffe::/48 max 48 as 4242420018;
 route fdca:ffee:ffda::/48 max 64 as 65038;
 route fdca:ffee:ffda::/48 max 64 as 4242420101;
@@ -1170,6 +1171,7 @@ route fd10:127:2424::/48 max 64 as 4201270024;
 route fd10:127:2424::/48 max 64 as 4242420088;
 route fd11:a770:64a5::/48 max 48 as 4242420980;
 route fd99:2294:4186::/48 max 48 as 4242423520;
+route fdfa:5a13:9825::/48 max 48 as 4242423564;
 route fdfa:ead5:d47f::/48 max 48 as 4242422561;
 route fd94:c9b4:7bda::/48 max 64 as 4242421475;
 route fdb0:5279:7365::/48 max 48 as 4242421192;
@@ -2479,7 +2481,6 @@ route fd42:23:149::/48 max 64 as 4242420123;
 route fddb:1200:8988::/48 max 48 as 4242423898;
 route fdc8:888:cf6::/48 max 64 as 4242420888;
 route fd45:ae2e:e260::/48 max 48 as 4242422318;
-route fd3e:bc05:2d6::/48 max 48 as 4242422786;
 route fdd3:5d16:b5dd::/48 max 64 as 65528;
 route fd42:ac6a:d1c1::/48 max 48 as 4242421444;
 route fdee:fdcc:f4c9::/48 max 48 as 63437;
