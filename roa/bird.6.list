@@ -1,6 +1,6 @@
 # roa_wizard 0.1.12 - Kioubit.dn42
-# Created: 1797483987
-# Commit: 2a8ee9ecfcb870b76e7208903321561e6d867998
+# Created: 1797521022
+# Commit: 28e07f141952362b378d68b83847989be0d629a9
 
 route fd00:801:3090::/44 max 64 as 4242420656;
 route fd72:7c8c:faf1::/48 max 48 as 4242422556;
@@ -2142,6 +2142,7 @@ route fd42:fa6::/48 max 64 as 4242421114;
 route fd88:ee35:b221::/48 max 48 as 4242423679;
 route fd1b:9ea:8139::/48 max 48 as 4242423976;
 route fddd:84e6:492::/48 max 48 as 4242422411;
+route fd6c:dff3:707::/48 max 48 as 4242421875;
 route fd6a:2031:cd24::/48 max 48 as 4242423570;
 route fd8b:3ae:246::/48 max 64 as 4242422888;
 route fd25:30b5:beab::/48 max 48 as 4242423600;
@@ -2399,6 +2400,7 @@ route fd33:e267:db05::/48 max 48 as 4242420275;
 route fd42:1877:222c::/48 max 64 as 4242421877;
 route fd1f:886a:8025::/48 max 48 as 4242422482;
 route fd86:86:7722::/48 max 48 as 4242420987;
+route fd7e:3b40:4f30::/48 max 48 as 4242420227;
 route fdd0:dd30:703a::/48 max 48 as 4242420601;
 route fd5d:82ea:beaa::/48 max 48 as 4242422004;
 route fd00:1100:8503::/48 max 48 as 4242420167;
@@ -2674,6 +2676,7 @@ route fd69:9013:888a::/48 max 64 as 4242422406;
 route fd71:b93:f16::/48 max 48 as 4242422753;
 route fd42:4399:7213::/48 max 64 as 4242423127;
 route fd30:4d65:18bb::/48 max 48 as 4242421046;
+route fd64:1031:4cf0::/48 max 48 as 4242420285;
 route fd10:2077:1bda::/48 max 64 as 4242420704;
 route fdbd:cd33:92f::/48 max 48 as 4242420009;
 route fd6c:bfd0:1122::/48 max 64 as 4242420919;

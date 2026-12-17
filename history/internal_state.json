@@ -1,5 +1,5 @@
 {
-  "last_commit": "2a8ee9ecfcb870b76e7208903321561e6d867998",
+  "last_commit": "28e07f141952362b378d68b83847989be0d629a9",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -34244,6 +34244,16 @@
           },
           "start": "2023-07-03T18:04:40",
           "end": "2026-12-13T16:38:55"
+        }
+      ],
+      "AS4242422373": [
+        {
+          "value": {
+            "as-name": "ILMBEAT-NET",
+            "mnt-by": "ILMBEAT-MNT"
+          },
+          "start": "2026-12-16T13:51:01",
+          "end": "2026-12-16T21:09:04"
         }
       ]
     },
@@ -98804,10 +98814,10 @@
       },
       "AS4242422373": {
         "val": {
-          "as-name": "ILMBEAT-NET",
+          "as-name": "ILMBEAT-DN42",
           "mnt-by": "ILMBEAT-MNT"
         },
-        "start": "2026-12-16T13:51:01"
+        "start": "2026-12-16T21:09:04"
       },
       "AS4242420988": {
         "val": {
@@ -98815,6 +98825,20 @@
           "mnt-by": "LCHMLAB-MNT"
         },
         "start": "2026-12-16T14:04:32"
+      },
+      "AS4242420227": {
+        "val": {
+          "as-name": "JEDG-AS",
+          "mnt-by": "JEDG-MNT"
+        },
+        "start": "2026-12-16T18:48:41"
+      },
+      "AS4242421875": {
+        "val": {
+          "as-name": "AS-BNUNNY-DN42",
+          "mnt-by": "BNUNNY-MNT"
+        },
+        "start": "2026-12-17T03:56:16"
       }
     },
     "dns": {
@@ -108543,6 +108567,24 @@
           "mnt-by": "MDK-MNT"
         },
         "start": "2026-12-16T13:59:58"
+      },
+      "bd1dkw.dn42": {
+        "val": {
+          "mnt-by": "YORK-MNT"
+        },
+        "start": "2026-12-17T05:31:51"
+      },
+      "york.dn42": {
+        "val": {
+          "mnt-by": "YORK-MNT"
+        },
+        "start": "2026-12-17T05:31:51"
+      },
+      "nebelwerk.dn42": {
+        "val": {
+          "mnt-by": "NEBELWERK-MNT"
+        },
+        "start": "2026-12-17T13:27:11"
       }
     },
     "mntner": {
@@ -124379,6 +124421,18 @@
           "mntner": "LCHMLAB-MNT"
         },
         "start": "2026-12-16T14:04:32"
+      },
+      "JEDG-MNT": {
+        "val": {
+          "mntner": "JEDG-MNT"
+        },
+        "start": "2026-12-16T18:48:41"
+      },
+      "BNUNNY-MNT": {
+        "val": {
+          "mntner": "BNUNNY-MNT"
+        },
+        "start": "2026-12-17T03:56:16"
       }
     },
     "registry": {
