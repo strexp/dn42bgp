@@ -1,5 +1,5 @@
 {
-  "last_commit": "28e07f141952362b378d68b83847989be0d629a9",
+  "last_commit": "db8720631ba27143007ae06565a363edbf84ab19",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98839,6 +98839,20 @@
           "mnt-by": "BNUNNY-MNT"
         },
         "start": "2026-12-17T03:56:16"
+      },
+      "AS4242420175": {
+        "val": {
+          "as-name": "AS-HUY0ZA-NET",
+          "mnt-by": "HUY0ZA-MNT"
+        },
+        "start": "2026-12-17T17:31:16"
+      },
+      "AS4242420440": {
+        "val": {
+          "as-name": "DAIDALOS-AS",
+          "mnt-by": "DAIDALOS-MNT"
+        },
+        "start": "2026-12-18T09:26:10"
       }
     },
     "dns": {
@@ -124433,6 +124447,18 @@
           "mntner": "BNUNNY-MNT"
         },
         "start": "2026-12-17T03:56:16"
+      },
+      "HUY0ZA-MNT": {
+        "val": {
+          "mntner": "HUY0ZA-MNT"
+        },
+        "start": "2026-12-17T17:31:16"
+      },
+      "DAIDALOS-MNT": {
+        "val": {
+          "mntner": "DAIDALOS-MNT"
+        },
+        "start": "2026-12-18T09:26:10"
       }
     },
     "registry": {
