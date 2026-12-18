@@ -1,5 +1,5 @@
 {
-  "last_commit": "db8720631ba27143007ae06565a363edbf84ab19",
+  "last_commit": "94d50b508438a20f9b42a93c297c2efecb79dbf9",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98853,6 +98853,20 @@
           "mnt-by": "DAIDALOS-MNT"
         },
         "start": "2026-12-18T09:26:10"
+      },
+      "AS4242422184": {
+        "val": {
+          "as-name": "ROOTWEBTR-AS",
+          "mnt-by": "ROOTWEBTR-MNT"
+        },
+        "start": "2026-12-18T14:24:10"
+      },
+      "AS4242420671": {
+        "val": {
+          "as-name": "JIBCOM-AS",
+          "mnt-by": "JIBCOM-MNT"
+        },
+        "start": "2026-12-18T17:09:41"
       }
     },
     "dns": {
@@ -108599,6 +108613,12 @@
           "mnt-by": "NEBELWERK-MNT"
         },
         "start": "2026-12-17T13:27:11"
+      },
+      "richo.dn42": {
+        "val": {
+          "mnt-by": "LCHMLAB-MNT"
+        },
+        "start": "2026-12-18T15:02:15"
       }
     },
     "mntner": {
@@ -124459,6 +124479,18 @@
           "mntner": "DAIDALOS-MNT"
         },
         "start": "2026-12-18T09:26:10"
+      },
+      "ROOTWEBTR-MNT": {
+        "val": {
+          "mntner": "ROOTWEBTR-MNT"
+        },
+        "start": "2026-12-18T14:24:10"
+      },
+      "JIBCOM-MNT": {
+        "val": {
+          "mntner": "JIBCOM-MNT"
+        },
+        "start": "2026-12-18T17:09:41"
       }
     },
     "registry": {
