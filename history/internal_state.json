@@ -1,5 +1,5 @@
 {
-  "last_commit": "94d50b508438a20f9b42a93c297c2efecb79dbf9",
+  "last_commit": "c4f0c4f26d94763d2ef171156394261645d65d42",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98867,6 +98867,13 @@
           "mnt-by": "JIBCOM-MNT"
         },
         "start": "2026-12-18T17:09:41"
+      },
+      "AS4242421226": {
+        "val": {
+          "as-name": "AS-JOETO-DN42",
+          "mnt-by": "JOETO-MNT"
+        },
+        "start": "2026-12-19T00:12:10"
       }
     },
     "dns": {
@@ -124491,6 +124498,12 @@
           "mntner": "JIBCOM-MNT"
         },
         "start": "2026-12-18T17:09:41"
+      },
+      "JOETO-MNT": {
+        "val": {
+          "mntner": "JOETO-MNT"
+        },
+        "start": "2026-12-19T00:12:10"
       }
     },
     "registry": {
