@@ -1,5 +1,5 @@
 {
-  "last_commit": "53ba45b17e385ef1b0beae8b0437e063112eeee7",
+  "last_commit": "0baf35245c137ddec9f10c3fec1d5c6486a6af03",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98874,6 +98874,34 @@
           "mnt-by": "JOETO-MNT"
         },
         "start": "2026-12-19T00:12:10"
+      },
+      "AS4242421507": {
+        "val": {
+          "as-name": "AS-TXP110905-DN42",
+          "mnt-by": "TXP110905-MNT"
+        },
+        "start": "2026-12-19T09:27:00"
+      },
+      "AS4242420773": {
+        "val": {
+          "as-name": "PHUZION-AS",
+          "mnt-by": "PHUZION-MNT"
+        },
+        "start": "2026-12-19T15:19:04"
+      },
+      "AS4242423615": {
+        "val": {
+          "as-name": "TEIAMASTER-PQC-AS",
+          "mnt-by": "GAMBIARRO-MNT"
+        },
+        "start": "2026-12-19T16:29:10"
+      },
+      "AS4242421911": {
+        "val": {
+          "as-name": "AS-MONOLOSHKA-DN42",
+          "mnt-by": "MONOLOSHKA-MNT"
+        },
+        "start": "2026-12-20T13:49:48"
       }
     },
     "dns": {
@@ -108626,6 +108654,12 @@
           "mnt-by": "LCHMLAB-MNT"
         },
         "start": "2026-12-18T15:02:15"
+      },
+      "lolicon.dn42": {
+        "val": {
+          "mnt-by": "LOLICON-MNT"
+        },
+        "start": "2026-12-20T10:03:48"
       }
     },
     "mntner": {
@@ -124504,6 +124538,30 @@
           "mntner": "JOETO-MNT"
         },
         "start": "2026-12-19T00:12:10"
+      },
+      "TXP110905-MNT": {
+        "val": {
+          "mntner": "TXP110905-MNT"
+        },
+        "start": "2026-12-19T09:27:00"
+      },
+      "PHUZION-MNT": {
+        "val": {
+          "mntner": "PHUZION-MNT"
+        },
+        "start": "2026-12-19T15:19:04"
+      },
+      "GAMBIARRO-MNT": {
+        "val": {
+          "mntner": "GAMBIARRO-MNT"
+        },
+        "start": "2026-12-19T16:29:10"
+      },
+      "MONOLOSHKA-MNT": {
+        "val": {
+          "mntner": "MONOLOSHKA-MNT"
+        },
+        "start": "2026-12-20T13:49:48"
       }
     },
     "registry": {
