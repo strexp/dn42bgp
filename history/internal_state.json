@@ -1,5 +1,5 @@
 {
-  "last_commit": "0baf35245c137ddec9f10c3fec1d5c6486a6af03",
+  "last_commit": "4da92666532c00c5e89a4c540620d3b79aa39d26",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -18944,6 +18944,14 @@
           },
           "start": "2018-02-25T18:36:09",
           "end": "2024-10-14T17:43:58"
+        },
+        {
+          "value": {
+            "as-name": "ROGG-AS",
+            "mnt-by": "ROGG-MNT"
+          },
+          "start": "2026-04-05T17:42:26",
+          "end": "2026-12-20T17:50:44"
         }
       ],
       "AS4242423931": [
@@ -72149,6 +72157,15 @@
           "start": "2023-07-03T18:04:40",
           "end": "2026-12-13T16:38:55"
         }
+      ],
+      "ROGG-MNT": [
+        {
+          "value": {
+            "mntner": "ROGG-MNT"
+          },
+          "start": "2026-04-05T17:42:26",
+          "end": "2026-12-20T17:50:44"
+        }
       ]
     },
     "registry": {
@@ -94768,10 +94785,10 @@
       },
       "AS4242423930": {
         "val": {
-          "as-name": "ROGG-AS",
-          "mnt-by": "ROGG-MNT"
+          "as-name": "ROGGNET-AS",
+          "mnt-by": "ROGGNET-MNT"
         },
-        "start": "2026-04-05T17:42:26"
+        "start": "2026-12-20T17:50:44"
       },
       "AS4242421514": {
         "val": {
@@ -98902,6 +98919,20 @@
           "mnt-by": "MONOLOSHKA-MNT"
         },
         "start": "2026-12-20T13:49:48"
+      },
+      "AS4242423145": {
+        "val": {
+          "as-name": "SAIARCOT895-AS",
+          "mnt-by": "SAIARCOT895-MNT"
+        },
+        "start": "2026-12-20T18:28:02"
+      },
+      "AS4242422527": {
+        "val": {
+          "as-name": "AS-PACKETPIKA-DN42",
+          "mnt-by": "PACKETPIKA-MNT"
+        },
+        "start": "2026-12-21T06:57:27"
       }
     },
     "dns": {
@@ -108660,6 +108691,24 @@
           "mnt-by": "LOLICON-MNT"
         },
         "start": "2026-12-20T10:03:48"
+      },
+      "ebeard2.dn42": {
+        "val": {
+          "mnt-by": "EBEARD2-MNT"
+        },
+        "start": "2026-12-20T23:54:40"
+      },
+      "packetpika.dn42": {
+        "val": {
+          "mnt-by": "PACKETPIKA-MNT"
+        },
+        "start": "2026-12-21T06:57:27"
+      },
+      "xchg.dn42": {
+        "val": {
+          "mnt-by": "GTSIAM-MNT"
+        },
+        "start": "2026-12-21T08:24:58"
       }
     },
     "mntner": {
@@ -121113,12 +121162,6 @@
         },
         "start": "2026-04-03T18:13:26"
       },
-      "ROGG-MNT": {
-        "val": {
-          "mntner": "ROGG-MNT"
-        },
-        "start": "2026-04-05T17:42:26"
-      },
       "FRANK514-MNT": {
         "val": {
           "mntner": "FRANK514-MNT"
@@ -124562,6 +124605,24 @@
           "mntner": "MONOLOSHKA-MNT"
         },
         "start": "2026-12-20T13:49:48"
+      },
+      "ROGGNET-MNT": {
+        "val": {
+          "mntner": "ROGGNET-MNT"
+        },
+        "start": "2026-12-20T17:50:44"
+      },
+      "SAIARCOT895-MNT": {
+        "val": {
+          "mntner": "SAIARCOT895-MNT"
+        },
+        "start": "2026-12-20T18:28:02"
+      },
+      "PACKETPIKA-MNT": {
+        "val": {
+          "mntner": "PACKETPIKA-MNT"
+        },
+        "start": "2026-12-21T06:57:27"
       }
     },
     "registry": {
