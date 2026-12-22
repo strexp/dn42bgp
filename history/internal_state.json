@@ -1,5 +1,5 @@
 {
-  "last_commit": "4da92666532c00c5e89a4c540620d3b79aa39d26",
+  "last_commit": "1cfc15b049b82d0b73cbe7677a2bc6f41401164c",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98933,6 +98933,13 @@
           "mnt-by": "PACKETPIKA-MNT"
         },
         "start": "2026-12-21T06:57:27"
+      },
+      "AS4242423903": {
+        "val": {
+          "as-name": "AS-OLIO-DN42",
+          "mnt-by": "OLIO-MNT"
+        },
+        "start": "2026-12-21T17:02:45"
       }
     },
     "dns": {
@@ -108709,6 +108716,18 @@
           "mnt-by": "GTSIAM-MNT"
         },
         "start": "2026-12-21T08:24:58"
+      },
+      "francistel.dn42": {
+        "val": {
+          "mnt-by": "FRANCISTEL-MNT"
+        },
+        "start": "2026-12-22T04:48:34"
+      },
+      "suichtel.dn42": {
+        "val": {
+          "mnt-by": "SUICHTEL-MNT"
+        },
+        "start": "2026-12-22T09:32:25"
       }
     },
     "mntner": {
@@ -124623,6 +124642,12 @@
           "mntner": "PACKETPIKA-MNT"
         },
         "start": "2026-12-21T06:57:27"
+      },
+      "OLIO-MNT": {
+        "val": {
+          "mntner": "OLIO-MNT"
+        },
+        "start": "2026-12-21T17:02:45"
       }
     },
     "registry": {
