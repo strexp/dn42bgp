@@ -1,5 +1,5 @@
 {
-  "last_commit": "1cfc15b049b82d0b73cbe7677a2bc6f41401164c",
+  "last_commit": "2c641e21af36e6a0dc14afdc1a8aecef9f245e96",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98940,6 +98940,13 @@
           "mnt-by": "OLIO-MNT"
         },
         "start": "2026-12-21T17:02:45"
+      },
+      "AS4242423360": {
+        "val": {
+          "as-name": "IMITATE9286-AS",
+          "mnt-by": "IMITATE9286-MNT"
+        },
+        "start": "2026-12-22T10:51:49"
       }
     },
     "dns": {
@@ -124648,6 +124655,12 @@
           "mntner": "OLIO-MNT"
         },
         "start": "2026-12-21T17:02:45"
+      },
+      "IMITATE9286-MNT": {
+        "val": {
+          "mntner": "IMITATE9286-MNT"
+        },
+        "start": "2026-12-22T10:51:49"
       }
     },
     "registry": {
