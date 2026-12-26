@@ -1,5 +1,5 @@
 {
-  "last_commit": "3411659e1ef3bdcdc954b974da89b6c743ca48e7",
+  "last_commit": "aa86211c488dcec79fa200e8a51325ce3902364d",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98968,6 +98968,13 @@
           "mnt-by": "ROUTE57-MNT"
         },
         "start": "2026-12-23T21:24:07"
+      },
+      "AS4242422790": {
+        "val": {
+          "as-name": "ASNK-AS",
+          "mnt-by": "ASNK-MNT"
+        },
+        "start": "2026-12-26T04:43:56"
       }
     },
     "dns": {
@@ -108780,6 +108787,12 @@
           "mnt-by": "IMITATE9286-MNT"
         },
         "start": "2026-12-24T23:09:42"
+      },
+      "niconeikoworks.dn42": {
+        "val": {
+          "mnt-by": "NICONEIKOWORKS-MNT"
+        },
+        "start": "2026-12-25T18:34:25"
       }
     },
     "mntner": {
@@ -124724,6 +124737,12 @@
           "mntner": "ROUTE57-MNT"
         },
         "start": "2026-12-23T21:24:07"
+      },
+      "ASNK-MNT": {
+        "val": {
+          "mntner": "ASNK-MNT"
+        },
+        "start": "2026-12-26T04:43:56"
       }
     },
     "registry": {
