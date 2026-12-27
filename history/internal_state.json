@@ -1,5 +1,5 @@
 {
-  "last_commit": "14ef1133dfa566d17364017fd5ed9e6637189263",
+  "last_commit": "a7be038d7fb4b98ef4664c6d623e8b0446ae8360",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -98975,6 +98975,41 @@
           "mnt-by": "ASNK-MNT"
         },
         "start": "2026-12-26T04:43:56"
+      },
+      "AS4242420506": {
+        "val": {
+          "as-name": "AS-VINT-DN42",
+          "mnt-by": "VINT-MNT"
+        },
+        "start": "2026-12-26T17:30:08"
+      },
+      "AS4242423986": {
+        "val": {
+          "as-name": "AS-XY-DN42",
+          "mnt-by": "XY-MNT"
+        },
+        "start": "2026-12-26T17:42:37"
+      },
+      "AS4242422877": {
+        "val": {
+          "as-name": "VMAJSTER-AS",
+          "mnt-by": "VMAJSTER-MNT"
+        },
+        "start": "2026-12-26T17:58:42"
+      },
+      "AS4242423819": {
+        "val": {
+          "as-name": "GABAWEB-AS",
+          "mnt-by": "GABAWEB-MNT"
+        },
+        "start": "2026-12-26T21:14:19"
+      },
+      "AS4242420526": {
+        "val": {
+          "as-name": "BERNKASTEL-AS",
+          "mnt-by": "BERNKASTEL-MNT"
+        },
+        "start": "2026-12-27T00:35:14"
       }
     },
     "dns": {
@@ -108793,6 +108828,18 @@
           "mnt-by": "NICONEIKOWORKS-MNT"
         },
         "start": "2026-12-25T18:34:25"
+      },
+      "vmajster.dn42": {
+        "val": {
+          "mnt-by": "VMAJSTER-MNT"
+        },
+        "start": "2026-12-26T17:58:42"
+      },
+      "gabaweb.dn42": {
+        "val": {
+          "mnt-by": "GABAWEB-MNT"
+        },
+        "start": "2026-12-26T21:14:19"
       }
     },
     "mntner": {
@@ -124743,6 +124790,36 @@
           "mntner": "ASNK-MNT"
         },
         "start": "2026-12-26T04:43:56"
+      },
+      "VINT-MNT": {
+        "val": {
+          "mntner": "VINT-MNT"
+        },
+        "start": "2026-12-26T17:30:08"
+      },
+      "XY-MNT": {
+        "val": {
+          "mntner": "XY-MNT"
+        },
+        "start": "2026-12-26T17:42:37"
+      },
+      "VMAJSTER-MNT": {
+        "val": {
+          "mntner": "VMAJSTER-MNT"
+        },
+        "start": "2026-12-26T17:58:42"
+      },
+      "GABAWEB-MNT": {
+        "val": {
+          "mntner": "GABAWEB-MNT"
+        },
+        "start": "2026-12-26T21:14:19"
+      },
+      "BERNKASTEL-MNT": {
+        "val": {
+          "mntner": "BERNKASTEL-MNT"
+        },
+        "start": "2026-12-27T00:35:14"
       }
     },
     "registry": {
