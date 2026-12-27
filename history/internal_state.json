@@ -1,5 +1,5 @@
 {
-  "last_commit": "a7be038d7fb4b98ef4664c6d623e8b0446ae8360",
+  "last_commit": "b8218c293f2570d00d7e0503fe60a2b656b6b446",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -26394,6 +26394,14 @@
           },
           "start": "2020-12-27T11:06:18",
           "end": "2023-10-13T16:07:08"
+        },
+        {
+          "value": {
+            "as-name": "NCTS-AS",
+            "mnt-by": "NCTS-MNT"
+          },
+          "start": "2023-10-13T16:07:08",
+          "end": "2026-12-26T21:19:51"
         }
       ],
       "AS4242420344": [
@@ -45077,6 +45085,15 @@
           },
           "start": "2023-07-08T12:37:03",
           "end": "2026-12-13T16:38:55"
+        }
+      ],
+      "ncts.dn42": [
+        {
+          "value": {
+            "mnt-by": "NCTS-MNT"
+          },
+          "start": "2023-10-13T16:07:08",
+          "end": "2026-12-26T21:19:51"
         }
       ]
     },
@@ -72166,6 +72183,15 @@
           "start": "2026-04-05T17:42:26",
           "end": "2026-12-20T17:50:44"
         }
+      ],
+      "NCTS-MNT": [
+        {
+          "value": {
+            "mntner": "NCTS-MNT"
+          },
+          "start": "2023-10-13T16:07:08",
+          "end": "2026-12-26T21:19:51"
+        }
       ]
     },
     "registry": {
@@ -81748,13 +81774,6 @@
           "mnt-by": "YUUTAW-MNT"
         },
         "start": "2020-12-24T19:32:12"
-      },
-      "AS4242422339": {
-        "val": {
-          "as-name": "NCTS-AS",
-          "mnt-by": "NCTS-MNT"
-        },
-        "start": "2023-10-13T16:07:08"
       },
       "AS4242421288": {
         "val": {
@@ -99004,6 +99023,13 @@
         },
         "start": "2026-12-26T21:14:19"
       },
+      "AS4242422337": {
+        "val": {
+          "as-name": "AS-NYKTAS42",
+          "mnt-by": "NYKTAS-MNT"
+        },
+        "start": "2026-12-26T21:19:51"
+      },
       "AS4242420526": {
         "val": {
           "as-name": "BERNKASTEL-AS",
@@ -103170,12 +103196,6 @@
           "mnt-by": "MOZZIE-MNT"
         },
         "start": "2023-10-10T11:35:56"
-      },
-      "ncts.dn42": {
-        "val": {
-          "mnt-by": "NCTS-MNT"
-        },
-        "start": "2023-10-13T16:07:08"
       },
       "matthieu.dn42": {
         "val": {
@@ -108840,6 +108860,12 @@
           "mnt-by": "GABAWEB-MNT"
         },
         "start": "2026-12-26T21:14:19"
+      },
+      "nyktas.dn42": {
+        "val": {
+          "mnt-by": "NYKTAS-MNT"
+        },
+        "start": "2026-12-26T21:19:51"
       }
     },
     "mntner": {
@@ -114440,12 +114466,6 @@
           "mntner": "NETAVIATOR-MNT"
         },
         "start": "2023-10-10T13:13:48"
-      },
-      "NCTS-MNT": {
-        "val": {
-          "mntner": "NCTS-MNT"
-        },
-        "start": "2023-10-13T16:07:08"
       },
       "SOULTER-MNT": {
         "val": {
@@ -124814,6 +124834,12 @@
           "mntner": "GABAWEB-MNT"
         },
         "start": "2026-12-26T21:14:19"
+      },
+      "NYKTAS-MNT": {
+        "val": {
+          "mntner": "NYKTAS-MNT"
+        },
+        "start": "2026-12-26T21:19:51"
       },
       "BERNKASTEL-MNT": {
         "val": {

@@ -1,6 +1,6 @@
 # roa_wizard 0.1.12 - Kioubit.dn42
-# Created: 1798386206
-# Commit: a7be038d7fb4b98ef4664c6d623e8b0446ae8360
+# Created: 1798405577
+# Commit: b8218c293f2570d00d7e0503fe60a2b656b6b446
 
 route fd6a:93d4:3358::/48 max 48 as 4242421510;
 route fdd6:fd46:4fcd::/48 max 48 as 4242420135;
@@ -2708,7 +2708,7 @@ route fdd0:b971:a0bf::/48 max 48 as 4242422297;
 route fd00:4bcd:1d90::/48 max 48 as 4242423535;
 route fd42:ccc:fd::/64 max 64 as 4242422800;
 route fdcc:7cca:365d::/48 max 48 as 4242423573;
-route fdd4:23a3:9727::/48 max 48 as 4242422339;
+route fdd4:23a3:9727::/48 max 48 as 4242422337;
 route fddd:3e7b:1f01::/48 max 48 as 4242422790;
 route fdb3:60d8:a5ad::/48 max 48 as 4242420151;
 route fdf5:c659:8cfa::/48 max 48 as 4242420873;
