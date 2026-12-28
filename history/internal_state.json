@@ -1,5 +1,5 @@
 {
-  "last_commit": "660c81dede10cac152dd017d193fee35a2e31b05",
+  "last_commit": "e22a569b3d799871f1566f176555b3b2fe91b202",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -99036,6 +99036,20 @@
           "mnt-by": "BERNKASTEL-MNT"
         },
         "start": "2026-12-27T00:35:14"
+      },
+      "AS4242420317": {
+        "val": {
+          "as-name": "LOLO-AS",
+          "mnt-by": "LOLO-MNT"
+        },
+        "start": "2026-12-27T23:48:24"
+      },
+      "AS4242420723": {
+        "val": {
+          "as-name": "ARSFY-AS",
+          "mnt-by": "ARSFY-MNT"
+        },
+        "start": "2026-12-28T13:05:16"
       }
     },
     "dns": {
@@ -108872,6 +108886,12 @@
           "mnt-by": "XY-MNT"
         },
         "start": "2026-12-27T16:47:49"
+      },
+      "me.dn42": {
+        "val": {
+          "mnt-by": "AXIOM-MNT"
+        },
+        "start": "2026-12-28T03:04:01"
       }
     },
     "mntner": {
@@ -124852,6 +124872,18 @@
           "mntner": "BERNKASTEL-MNT"
         },
         "start": "2026-12-27T00:35:14"
+      },
+      "LOLO-MNT": {
+        "val": {
+          "mntner": "LOLO-MNT"
+        },
+        "start": "2026-12-27T23:48:24"
+      },
+      "ARSFY-MNT": {
+        "val": {
+          "mntner": "ARSFY-MNT"
+        },
+        "start": "2026-12-28T13:05:16"
       }
     },
     "registry": {
