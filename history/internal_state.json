@@ -1,5 +1,5 @@
 {
-  "last_commit": "e22a569b3d799871f1566f176555b3b2fe91b202",
+  "last_commit": "d53d4ef49ace2dd6c79c1f17aac967cb85e9151c",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -99050,6 +99050,20 @@
           "mnt-by": "ARSFY-MNT"
         },
         "start": "2026-12-28T13:05:16"
+      },
+      "AS4242423175": {
+        "val": {
+          "as-name": "CODY-AS",
+          "mnt-by": "CODY-MNT"
+        },
+        "start": "2026-12-28T14:42:55"
+      },
+      "AS4242423431": {
+        "val": {
+          "as-name": "AS-MOSSFJORD-DN42",
+          "mnt-by": "MOSSFJORD-MNT"
+        },
+        "start": "2026-12-28T21:03:04"
       }
     },
     "dns": {
@@ -124884,6 +124898,18 @@
           "mntner": "ARSFY-MNT"
         },
         "start": "2026-12-28T13:05:16"
+      },
+      "CODY-MNT": {
+        "val": {
+          "mntner": "CODY-MNT"
+        },
+        "start": "2026-12-28T14:42:55"
+      },
+      "MOSSFJORD-MNT": {
+        "val": {
+          "mntner": "MOSSFJORD-MNT"
+        },
+        "start": "2026-12-28T21:03:04"
       }
     },
     "registry": {
