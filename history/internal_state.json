@@ -1,5 +1,5 @@
 {
-  "last_commit": "978cce9723778c8b0c4cc665de230642621ba520",
+  "last_commit": "1dd2557bd270f755ae7ed0377a742099eaaeceba",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -99088,6 +99088,13 @@
           "mnt-by": "MOSSFJORD-MNT"
         },
         "start": "2026-12-28T21:03:04"
+      },
+      "AS4242421336": {
+        "val": {
+          "as-name": "FINATT-AS",
+          "mnt-by": "FINATT-MNT"
+        },
+        "start": "2026-12-29T19:41:48"
       }
     },
     "dns": {
@@ -108924,6 +108931,18 @@
           "mnt-by": "AXIOM-MNT"
         },
         "start": "2026-12-28T03:04:01"
+      },
+      "arsfy.dn42": {
+        "val": {
+          "mnt-by": "ARSFY-MNT"
+        },
+        "start": "2026-12-29T10:17:44"
+      },
+      "cody.dn42": {
+        "val": {
+          "mnt-by": "CODY-MNT"
+        },
+        "start": "2026-12-29T15:28:55"
       }
     },
     "mntner": {
@@ -124934,6 +124953,12 @@
           "mntner": "MOSSFJORD-MNT"
         },
         "start": "2026-12-28T21:03:04"
+      },
+      "FINATT-MNT": {
+        "val": {
+          "mntner": "FINATT-MNT"
+        },
+        "start": "2026-12-29T19:41:48"
       }
     },
     "registry": {
