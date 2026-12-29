@@ -1,5 +1,5 @@
 {
-  "last_commit": "d53d4ef49ace2dd6c79c1f17aac967cb85e9151c",
+  "last_commit": "978cce9723778c8b0c4cc665de230642621ba520",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -18952,6 +18952,14 @@
           },
           "start": "2026-04-05T17:42:26",
           "end": "2026-12-20T17:50:44"
+        },
+        {
+          "value": {
+            "as-name": "ROGGNET-AS",
+            "mnt-by": "ROGGNET-MNT"
+          },
+          "start": "2026-12-20T17:50:44",
+          "end": "2026-12-29T04:47:22"
         }
       ],
       "AS4242423931": [
@@ -45094,6 +45102,15 @@
           },
           "start": "2023-10-13T16:07:08",
           "end": "2026-12-26T21:19:51"
+        }
+      ],
+      "sao.dn42": [
+        {
+          "value": {
+            "mnt-by": "JPS-MNT"
+          },
+          "start": "2024-11-09T14:55:25",
+          "end": "2026-12-28T17:06:49"
         }
       ]
     },
@@ -94804,10 +94821,10 @@
       },
       "AS4242423930": {
         "val": {
-          "as-name": "ROGGNET-AS",
+          "as-name": "GGRT-NETWORK",
           "mnt-by": "ROGGNET-MNT"
         },
-        "start": "2026-12-20T17:50:44"
+        "start": "2026-12-29T04:47:22"
       },
       "AS4242421514": {
         "val": {
@@ -99043,6 +99060,13 @@
           "mnt-by": "LOLO-MNT"
         },
         "start": "2026-12-27T23:48:24"
+      },
+      "AS4242423213": {
+        "val": {
+          "as-name": "AS-SEINJONE-DN42",
+          "mnt-by": "SEINJONE-MNT"
+        },
+        "start": "2026-12-28T01:46:57"
       },
       "AS4242420723": {
         "val": {
@@ -104466,12 +104490,6 @@
           "mnt-by": "N9-MNT"
         },
         "start": "2024-11-08T13:14:47"
-      },
-      "sao.dn42": {
-        "val": {
-          "mnt-by": "JPS-MNT"
-        },
-        "start": "2024-11-09T14:55:25"
       },
       "papadakis-it.dn42": {
         "val": {
@@ -124892,6 +124910,12 @@
           "mntner": "LOLO-MNT"
         },
         "start": "2026-12-27T23:48:24"
+      },
+      "SEINJONE-MNT": {
+        "val": {
+          "mntner": "SEINJONE-MNT"
+        },
+        "start": "2026-12-28T01:46:57"
       },
       "ARSFY-MNT": {
         "val": {
