@@ -1,5 +1,5 @@
 {
-  "last_commit": "1dd2557bd270f755ae7ed0377a742099eaaeceba",
+  "last_commit": "0bd19cd6ed2c3f83693c474c0fdf68b203260243",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -99095,6 +99095,13 @@
           "mnt-by": "FINATT-MNT"
         },
         "start": "2026-12-29T19:41:48"
+      },
+      "AS4242421533": {
+        "val": {
+          "as-name": "AS-TUSZKI-DN42",
+          "mnt-by": "TUSZKI-MNT"
+        },
+        "start": "2026-12-30T11:26:55"
       }
     },
     "dns": {
@@ -124959,6 +124966,12 @@
           "mntner": "FINATT-MNT"
         },
         "start": "2026-12-29T19:41:48"
+      },
+      "TUSZKI-MNT": {
+        "val": {
+          "mntner": "TUSZKI-MNT"
+        },
+        "start": "2026-12-30T11:26:55"
       }
     },
     "registry": {
