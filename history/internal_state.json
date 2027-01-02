@@ -1,5 +1,5 @@
 {
-  "last_commit": "89c40562b94c06ddaf44f50783148b78b8e7cec0",
+  "last_commit": "dd7e0a108de7de8c70e4be379905db304c370e30",
   "timeline_data": {
     "aut-num": {
       "AS64826": [
@@ -99144,6 +99144,34 @@
           "mnt-by": "MTRNORD-MNT"
         },
         "start": "2027-01-01T21:16:12"
+      },
+      "AS4242423542": {
+        "val": {
+          "as-name": "BITBARON-AS",
+          "mnt-by": "BITBARON-MNT"
+        },
+        "start": "2027-01-01T22:41:35"
+      },
+      "AS4242422082": {
+        "val": {
+          "as-name": "AS-TOMAS-BARA-DN42",
+          "mnt-by": "TOMAS-BARA-MNT"
+        },
+        "start": "2027-01-01T23:53:50"
+      },
+      "AS4242421567": {
+        "val": {
+          "as-name": "ISOTOPE-AS",
+          "mnt-by": "ISOTOPE-MNT"
+        },
+        "start": "2027-01-02T05:04:14"
+      },
+      "AS4242422197": {
+        "val": {
+          "as-name": "AS-RDNET-DN42",
+          "mnt-by": "RDNET-MNT"
+        },
+        "start": "2027-01-02T11:32:18"
       }
     },
     "dns": {
@@ -109022,6 +109050,12 @@
           "mnt-by": "MTRNORD-MNT"
         },
         "start": "2027-01-01T21:16:12"
+      },
+      "isotope.dn42": {
+        "val": {
+          "mnt-by": "ISOTOPE-MNT"
+        },
+        "start": "2027-01-02T05:04:14"
       }
     },
     "mntner": {
@@ -125080,6 +125114,30 @@
           "mntner": "MTRNORD-MNT"
         },
         "start": "2027-01-01T21:16:12"
+      },
+      "BITBARON-MNT": {
+        "val": {
+          "mntner": "BITBARON-MNT"
+        },
+        "start": "2027-01-01T22:41:35"
+      },
+      "TOMAS-BARA-MNT": {
+        "val": {
+          "mntner": "TOMAS-BARA-MNT"
+        },
+        "start": "2027-01-01T23:53:50"
+      },
+      "ISOTOPE-MNT": {
+        "val": {
+          "mntner": "ISOTOPE-MNT"
+        },
+        "start": "2027-01-02T05:04:14"
+      },
+      "RDNET-MNT": {
+        "val": {
+          "mntner": "RDNET-MNT"
+        },
+        "start": "2027-01-02T11:32:18"
       }
     },
     "registry": {
