@@ -1,5 +1,5 @@
 # roa_wizard 0.1.12 - Kioubit.dn42
-# Created: 1798842585
+# Created: 1798868811
 # Commit: 89c40562b94c06ddaf44f50783148b78b8e7cec0
 
 route 172.20.32.192/27 max 27 as 4242422199;
